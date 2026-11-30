@@ -45,6 +45,18 @@
   font-size: 2.625rem;
 }
 
+/* Keep precedence over default-theme rules that Slidev can inject later. */
+html .slidev-layout h1 + p {
+  margin-top: 1rem;
+  color: inherit;
+  opacity: 1;
+}
+
+/* A fully italicized Markdown paragraph after the title is a subtitle. */
+.slidev-layout h1 + p:has(> em:only-child) {
+  color: #475569;
+}
+
 .slidev-layout h2 {
   margin: 1.25rem 0;
   font-size: 1.75rem;
