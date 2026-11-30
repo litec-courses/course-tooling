@@ -23,7 +23,7 @@ Course repositories pin an immutable GitHub tag:
 ```json
 {
   "devDependencies": {
-    "slidev-theme-litec": "github:litec-courses/course-tooling#v0.9.1"
+    "slidev-theme-litec": "github:litec-courses/course-tooling#v0.9.3"
   }
 }
 ```
@@ -73,6 +73,29 @@ themeConfig:
 ```
 
 A course can also install and select a different Slidev theme. Local overrides stay in the course repository and do not require a fork of `course-tooling`.
+
+## Slide titles and subtitles
+
+Use `#` for each slide title and `##` for a real subsection. An optional subtitle is a fully italicized paragraph immediately after the title. Ordinary introductory paragraphs remain dark body text; bold selected key terms rather than entire paragraphs.
+
+```md
+# Accessible content
+
+*Structure, navigation, and readability*
+
+**Accessibility** means people with different abilities can perceive and use the content.
+```
+
+This convention remains readable directly on GitHub, without attribute lines or decorative HTML. The theme removes the inherited negative paragraph margin and reduced opacity after titles. Explicit subtitles use a subdued, opaque text color instead.
+
+## Changes in v0.9.3
+
+- Display introductory paragraphs at full opacity in the normal body color, with positive spacing below slide titles.
+- Style explicit Markdown subtitles (`*Subtitle*` immediately after `# Title`) in a subdued text color.
+- Add subtitle and definition examples to the theme preview.
+- Update the pinned development dependencies to Slidev 53.2.1 and Playwright Chromium 1.65.1. The default theme 0.25.0 and YAML parser 2.9.1 remain at their current stable versions.
+
+**Upgrade notes:** Existing plain-text subtitles now appear as body content. Italicize intended subtitles in course slides; leave explanations and instructions as ordinary paragraphs. After upgrading both immutable package and workflow pins, remove equivalent course-local typography overrides (including the temporary MEDT3 rule). Publisher configuration is unchanged. When updating course repositories, also align their direct Slidev and Playwright pins with the tested versions and reinstall the matching Chromium build for PDF export. Review densely filled slides because the larger title-to-paragraph spacing can change content height.
 
 ## Changes in v0.9.2
 

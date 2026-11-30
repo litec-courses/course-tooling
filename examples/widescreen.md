@@ -9,7 +9,7 @@ themeConfig:
 
 # LiTec Theme in 16:9
 
-Course repositories can override the default presentation format.
+*Course repositories can override the default presentation format.*
 
 ---
 layout: exercise

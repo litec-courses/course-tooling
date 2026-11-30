@@ -7,7 +7,7 @@ themeConfig:
 
 # LiTec Slidev Theme
 
-Shared defaults remain configurable in each course repository.
+*Shared defaults remain configurable in each course repository.*
 
 ---
 layout: section
@@ -15,7 +15,25 @@ layout: section
 
 # Section
 
-Clear visual structure for a new topic.
+*Clear visual structure for a new topic.*
+
+---
+
+# Explicit subtitle
+
+*Structure, navigation, and readability*
+
+**Accessibility** means people with different abilities can perceive and use the content.
+
+The subtitle is secondary; this explanation stays in the normal body color.
+
+---
+
+# Definitions stay readable
+
+**Accessibility** means people with different abilities can perceive and use the content.
+
+An introductory definition is ordinary teaching content, even directly after the title.
 
 ---
 
